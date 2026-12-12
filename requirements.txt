@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn>=1.2
+xgboost>=2.0
+shap>=0.44
+joblib
+matplotlib
+streamlit>=1.50
+pytest

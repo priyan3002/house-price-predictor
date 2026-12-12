@@ -1,0 +1,17 @@
+{
+  "best_model": "xgboost",
+  "cv_rmse_log": {
+    "ridge": 0.14253819786636807,
+    "random_forest": 0.14174444837783268,
+    "xgboost": 0.120363253829047
+  },
+  "test_rmse_log": 0.1318278964180162,
+  "test_mae_dollars": 15939.249589754583,
+  "test_r2": 0.8742542608509725,
+  "interval_target_coverage": 0.9,
+  "interval_test_coverage": 0.9178082191780822,
+  "interval_half_width_pct": 18.843074426103197,
+  "n_train": 992,
+  "n_calibration": 249,
+  "n_test": 219
+}
